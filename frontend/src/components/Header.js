@@ -4,19 +4,14 @@ import SearchBar from "./SearchBar";
 import "../App.css";
 
 export default function Header({showBackButton=false ,showLogoutButton=true}){
-    const [query,setQuery]=useState("");
+   
     const [name,setName]=useState("");
     const navigate=useNavigate();
 
     const location=useLocation();
-    const isReelsPage=location.pathname.startsWith("/reels");
+    
 
-    const handleSearch=(e)=>{
-      e.preventDefault();
-      if(query.trim()!==""){
-        navigate(`/reels/${query.toLowerCase()}`);
-      }
-    }
+   
     const handleLogout=()=>{
       const confirmLogout=window.confirm("Are you sure you want to logout?");
       if(confirmLogout){
