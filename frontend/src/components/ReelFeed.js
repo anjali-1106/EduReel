@@ -20,7 +20,7 @@ export default function ReelFeed() {
       //.catch((err) => console.log(err));
   }, [topic]);
    const [isLiked ,setIsLiked]=useState(false);
-  
+  const[likeCount ,setLikeCount]=useState(false);
 
       const toggleLike=()=>{
         if(isLiked){
