@@ -1,0 +1,41 @@
+.reel-page{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+.reel-title{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #38bdf8;
+}
+.reel-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.reel-card{
+    background: rgba(255, 255,255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0,0,0.5);
+    transition: transform 0.3s ease;
+}
+.reel-card:hover{
+    transform: scale(1.04);
+}
+.reel-card iframe{
+   /* width: 200px;*/
+    height: 500px;
+    border-radius: 15px;
+}
+.reel-caption{
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: 0.9;
+}

@@ -1,0 +1,169 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.bigContainer{
+  display: flex;
+}
+.containerNav{
+  display: inline-block;
+background-color: #ebe1ba;
+width: 100%;
+align-items: center;
+justify-content: center;
+text-align: center;
+
+}
+.SearchBar{
+  width: 50%;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+
+}
+.header-right{
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 15px;
+}
+.header-left{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.back-home-btn{
+    background-color: #38bdf8;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 0;
+    
+}
+.user-profile{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avtar-circle{
+  width: 35px;
+  height: 35px;
+  background-color: #dd5a5a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+.user-name{
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  text-transform: capitalize;
+ 
+}
+
+.logout-btn{
+  background-color: lightcoral;
+  color: white;
+  padding: 8px 16px;
+   border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-weight: bold;
+  margin-top: 15px;
+  margin-left: 90%;
+  font-weight: bold;
+  transition: 0.3s;
+}
+/* Layout Wrapper */
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Pushes left, center, and right apart */
+  padding: 10px 20px;
+  width: 100%;
+}
+
+.header-left, .header-right-spacer {
+  flex: 1; /* Both take equal space so the center stays centered */
+}
+
+.header-center {
+  flex: 2;
+  text-align: center;
+}
+
+/* Back Button Styling */
+.back-home-btn {
+  background-color: #1e293b; /* Dark Slate */
+  color: #f8fafc;
+  border: 1px solid #334155;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+
+.back-home-btn:hover {
+  background-color: #334155;
+  border-color: #475569;
+  transform: translateX(-2px); /* Subtle nudge to the left */
+}
+
+
+.tagline {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin: 0;
+}

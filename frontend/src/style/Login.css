@@ -1,0 +1,74 @@
+magic-body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(-45deg,#ee7752,#e73c7e,#23a6d5,#23d5ab);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+    
+}
+@keyframes gradient{
+    0% {background-position:0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+.signup-card{
+    background :rgba(255,255,255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135,0.37);
+    border: 1px solid rgba(255,255,255, 0.18);
+    width: 350px;
+    text-align: center;
+    color: white;
+}
+.signup-card h2{
+    margin-bottom: 30px;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+.input-group{
+    margin-bottom: 20px;
+    text-align: left;
+}
+.input-group input{
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(255,255,255, 0.2);
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+.input-group input::placeholder{
+    color: rgba(255,255,255, 0.7);
+}
+.input-group input:focus{
+    background: rgba(255,255,255, 0.3);
+    box-shadow: 0 0 10px rgba(255,255,255, 0.5);
+}
+.magic-button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #6c5ce7;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.magic-button:hover{
+    background: #a29bfe;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(108,93,231, 0.4);
+}
