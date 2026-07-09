@@ -7,7 +7,7 @@ export default function ReelFeed() {
   const { topic } = useParams();
   console.log("Topic",topic);
   const [reels, setReels] = useState([]);
- const navigate=useNavigate();
+ 
   useEffect(() => {
     
     fetch(`https://edureel-backend.onrender.com/search?q=${topic}`)
