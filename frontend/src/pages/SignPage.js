@@ -28,7 +28,7 @@ export default function SignupPage() {
 
     try {
       const res = await fetch(
-        "http://localhost:5000/api/auth/signup",
+        "https://edureel-backend.onrender.com/api/auth/signup",
         {
           method: "POST",
           headers: {

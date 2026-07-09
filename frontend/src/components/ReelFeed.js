@@ -9,8 +9,8 @@ export default function ReelFeed() {
   const [reels, setReels] = useState([]);
  const navigate=useNavigate();
   useEffect(() => {
-    //fetch(`http://127.0.0.1:5000/search?q=${topic}`)
-    fetch(`http://localhost:5000/search?q=${topic}`)
+    
+    fetch(`https://edureel-backend.onrender.com/search?q=${topic}`)
       .then((res) => res.json())
       .then((data)=>{
         console.log("API Data",data);
