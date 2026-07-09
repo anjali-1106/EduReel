@@ -1,6 +1,5 @@
 import { useParams } from "react-router-dom";
 import Header from "../components/Header";
-import ReelFeed from "../components/ReelFeed";
 import shorts from "../data/shorts";
 
 export default function Reels(){
